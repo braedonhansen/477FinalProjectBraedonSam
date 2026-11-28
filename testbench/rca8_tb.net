@@ -1,0 +1,2 @@
+cell rca8_tb
+inst DUT braedonh1 rca8 A<7:0>=A7,A6,A5,A4,A3,A2,A1,A0 B<7:0>=B7,B6,B5,B4,B3,B2,B1,B0 S<7:0>=S7,S6,S5,S4,S3,S2,S1,S0 sub=sub c7=c7 c8=c8 VDD=VDD GND=GND

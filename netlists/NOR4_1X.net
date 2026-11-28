@@ -1,0 +1,16 @@
+cell NOR4_1X
+pin in_a in
+pin in_b in
+pin in_c in
+pin in_d in
+pin out_e out
+pin VDD io
+pin GND io
+nmos MN0 D=out_e G=in_a S=GND B=GND w=120n l=45n fw=120n
+nmos MN1 D=out_e G=in_b S=GND B=GND w=120n l=45n fw=120n
+nmos MN2 D=out_e G=in_c S=GND B=GND w=120n l=45n fw=120n
+nmos MN3 D=out_e G=in_d S=GND B=GND w=120n l=45n fw=120n
+pmos MP0 D=p1 G=in_a S=VDD B=VDD w=960n l=45n fw=960n
+pmos MP1 D=p2 G=in_b S=p1 B=VDD w=960n l=45n fw=960n
+pmos MP2 D=p3 G=in_c S=p2 B=VDD w=960n l=45n fw=960n
+pmos MP3 D=out_e G=in_d S=p3 B=VDD w=960n l=45n fw=960n

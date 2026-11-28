@@ -1,0 +1,13 @@
+cell NAND3_1X
+pin in_a in
+pin in_b in
+pin in_c in
+pin out_d out
+pin VDD io
+pin GND io
+pmos MP0 D=out_d G=in_a S=VDD B=VDD w=240n l=45n fw=240n
+pmos MP1 D=out_d G=in_b S=VDD B=VDD w=240n l=45n fw=240n
+pmos MP2 D=out_d G=in_c S=VDD B=VDD w=240n l=45n fw=240n
+nmos MN0 D=out_d G=in_a S=n1 B=GND w=360n l=45n fw=360n
+nmos MN1 D=n1 G=in_b S=n2 B=GND w=360n l=45n fw=360n
+nmos MN2 D=n2 G=in_c S=GND B=GND w=360n l=45n fw=360n

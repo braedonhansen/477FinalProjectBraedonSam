@@ -1,0 +1,14 @@
+cell dff_r
+pin d in
+pin clk in
+pin rst in
+pin q out
+pin VDD io
+pin GND io
+inst U0 braedonh1 INV_1X in_a=rst out_b=clr_n VDD=VDD GND=GND
+inst G1 braedonh1 NAND3_1X in_a=clr_n in_b=n1 in_c=clk out_d=n2 VDD=VDD GND=GND
+inst G2 braedonh1 NAND3_1X in_a=n2 in_b=clk in_c=n4 out_d=n3 VDD=VDD GND=GND
+inst G3 braedonh1 NAND3_1X in_a=clr_n in_b=n3 in_c=d out_d=n4 VDD=VDD GND=GND
+inst G4 braedonh1 NAND2_1X in_a=n4 in_b=n2 out_c=n1 VDD=VDD GND=GND
+inst G5 braedonh1 NAND2_1X in_a=n2 in_b=qb out_c=q VDD=VDD GND=GND
+inst G6 braedonh1 NAND3_1X in_a=clr_n in_b=q in_c=n3 out_d=qb VDD=VDD GND=GND

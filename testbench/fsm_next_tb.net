@@ -1,0 +1,2 @@
+cell fsm_next_tb
+inst DUT braedonh1 fsm_next S_IDLE=S_IDLE S_DONE=S_DONE start=start op<2:0>=op2,op1,op0 NS<2:0>=NS2,NS1,NS0 VDD=VDD GND=GND

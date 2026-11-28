@@ -1,0 +1,4 @@
+simulator lang=spectre
+VVDD (VDD 0) vsource dc=1
+VGND (GND 0) vsource dc=0
+vec_include "/home/braedonh@vlab.usc.edu/work_gpdk045/fp_sim/vec/t1_rca8/t1_rca8.vec"

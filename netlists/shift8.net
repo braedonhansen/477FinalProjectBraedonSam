@@ -1,0 +1,30 @@
+cell shift8
+pin A<7:0> in
+pin sh<2:0> in
+pin y<7:0> out
+pin VDD io
+pin GND io
+inst M0_0 braedonh1 MUX_1X S=sh<0> A=A<0> B=GND Y=p<0> VDD=VDD VSS=GND
+inst M0_1 braedonh1 MUX_1X S=sh<0> A=A<1> B=A<0> Y=p<1> VDD=VDD VSS=GND
+inst M0_2 braedonh1 MUX_1X S=sh<0> A=A<2> B=A<1> Y=p<2> VDD=VDD VSS=GND
+inst M0_3 braedonh1 MUX_1X S=sh<0> A=A<3> B=A<2> Y=p<3> VDD=VDD VSS=GND
+inst M0_4 braedonh1 MUX_1X S=sh<0> A=A<4> B=A<3> Y=p<4> VDD=VDD VSS=GND
+inst M0_5 braedonh1 MUX_1X S=sh<0> A=A<5> B=A<4> Y=p<5> VDD=VDD VSS=GND
+inst M0_6 braedonh1 MUX_1X S=sh<0> A=A<6> B=A<5> Y=p<6> VDD=VDD VSS=GND
+inst M0_7 braedonh1 MUX_1X S=sh<0> A=A<7> B=A<6> Y=p<7> VDD=VDD VSS=GND
+inst M1_0 braedonh1 MUX_1X S=sh<1> A=p<0> B=GND Y=q<0> VDD=VDD VSS=GND
+inst M1_1 braedonh1 MUX_1X S=sh<1> A=p<1> B=GND Y=q<1> VDD=VDD VSS=GND
+inst M1_2 braedonh1 MUX_1X S=sh<1> A=p<2> B=p<0> Y=q<2> VDD=VDD VSS=GND
+inst M1_3 braedonh1 MUX_1X S=sh<1> A=p<3> B=p<1> Y=q<3> VDD=VDD VSS=GND
+inst M1_4 braedonh1 MUX_1X S=sh<1> A=p<4> B=p<2> Y=q<4> VDD=VDD VSS=GND
+inst M1_5 braedonh1 MUX_1X S=sh<1> A=p<5> B=p<3> Y=q<5> VDD=VDD VSS=GND
+inst M1_6 braedonh1 MUX_1X S=sh<1> A=p<6> B=p<4> Y=q<6> VDD=VDD VSS=GND
+inst M1_7 braedonh1 MUX_1X S=sh<1> A=p<7> B=p<5> Y=q<7> VDD=VDD VSS=GND
+inst M2_0 braedonh1 MUX_1X S=sh<2> A=q<0> B=GND Y=y<0> VDD=VDD VSS=GND
+inst M2_1 braedonh1 MUX_1X S=sh<2> A=q<1> B=GND Y=y<1> VDD=VDD VSS=GND
+inst M2_2 braedonh1 MUX_1X S=sh<2> A=q<2> B=GND Y=y<2> VDD=VDD VSS=GND
+inst M2_3 braedonh1 MUX_1X S=sh<2> A=q<3> B=GND Y=y<3> VDD=VDD VSS=GND
+inst M2_4 braedonh1 MUX_1X S=sh<2> A=q<4> B=q<0> Y=y<4> VDD=VDD VSS=GND
+inst M2_5 braedonh1 MUX_1X S=sh<2> A=q<5> B=q<1> Y=y<5> VDD=VDD VSS=GND
+inst M2_6 braedonh1 MUX_1X S=sh<2> A=q<6> B=q<2> Y=y<6> VDD=VDD VSS=GND
+inst M2_7 braedonh1 MUX_1X S=sh<2> A=q<7> B=q<3> Y=y<7> VDD=VDD VSS=GND

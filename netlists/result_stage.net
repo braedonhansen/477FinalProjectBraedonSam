@@ -1,0 +1,35 @@
+cell result_stage
+pin add_i<7:0> in
+pin logic_i<7:0> in
+pin shift_i<7:0> in
+pin grp<1:0> in
+pin ld_res in
+pin c7 in
+pin c8 in
+pin arith in
+pin clk in
+pin rst in
+pin result<7:0> out
+pin Z out
+pin N out
+pin C out
+pin V out
+pin VDD io
+pin GND io
+inst RS0 braedonh1 result_slice add_i=add_i<0> logic_i=logic_i<0> shift_i=shift_i<0> grp0=grp<0> grp1=grp<1> ld_res=ld_res clk=clk rst=rst r=result<0> mx=res<0> VDD=VDD GND=GND
+inst RS1 braedonh1 result_slice add_i=add_i<1> logic_i=logic_i<1> shift_i=shift_i<1> grp0=grp<0> grp1=grp<1> ld_res=ld_res clk=clk rst=rst r=result<1> mx=res<1> VDD=VDD GND=GND
+inst RS2 braedonh1 result_slice add_i=add_i<2> logic_i=logic_i<2> shift_i=shift_i<2> grp0=grp<0> grp1=grp<1> ld_res=ld_res clk=clk rst=rst r=result<2> mx=res<2> VDD=VDD GND=GND
+inst RS3 braedonh1 result_slice add_i=add_i<3> logic_i=logic_i<3> shift_i=shift_i<3> grp0=grp<0> grp1=grp<1> ld_res=ld_res clk=clk rst=rst r=result<3> mx=res<3> VDD=VDD GND=GND
+inst RS4 braedonh1 result_slice add_i=add_i<4> logic_i=logic_i<4> shift_i=shift_i<4> grp0=grp<0> grp1=grp<1> ld_res=ld_res clk=clk rst=rst r=result<4> mx=res<4> VDD=VDD GND=GND
+inst RS5 braedonh1 result_slice add_i=add_i<5> logic_i=logic_i<5> shift_i=shift_i<5> grp0=grp<0> grp1=grp<1> ld_res=ld_res clk=clk rst=rst r=result<5> mx=res<5> VDD=VDD GND=GND
+inst RS6 braedonh1 result_slice add_i=add_i<6> logic_i=logic_i<6> shift_i=shift_i<6> grp0=grp<0> grp1=grp<1> ld_res=ld_res clk=clk rst=rst r=result<6> mx=res<6> VDD=VDD GND=GND
+inst RS7 braedonh1 result_slice add_i=add_i<7> logic_i=logic_i<7> shift_i=shift_i<7> grp0=grp<0> grp1=grp<1> ld_res=ld_res clk=clk rst=rst r=result<7> mx=res<7> VDD=VDD GND=GND
+inst FL braedonh1 flag_logic res<7:0>=res<7:0> c7=c7 c8=c8 arith=arith Zd=Zd Cd=Cd Vd=Vd VDD=VDD GND=GND
+inst MHZ braedonh1 MUX_1X S=ld_res A=Z B=Zd Y=Z_dq VDD=VDD VSS=GND
+inst FFZ braedonh1 dff_r d=Z_dq clk=clk rst=rst q=Z VDD=VDD GND=GND
+inst MHN braedonh1 MUX_1X S=ld_res A=N B=res<7> Y=N_dq VDD=VDD VSS=GND
+inst FFN braedonh1 dff_r d=N_dq clk=clk rst=rst q=N VDD=VDD GND=GND
+inst MHC braedonh1 MUX_1X S=ld_res A=C B=Cd Y=C_dq VDD=VDD VSS=GND
+inst FFC braedonh1 dff_r d=C_dq clk=clk rst=rst q=C VDD=VDD GND=GND
+inst MHV braedonh1 MUX_1X S=ld_res A=V B=Vd Y=V_dq VDD=VDD VSS=GND
+inst FFV braedonh1 dff_r d=V_dq clk=clk rst=rst q=V VDD=VDD GND=GND

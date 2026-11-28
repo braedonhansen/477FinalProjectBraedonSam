@@ -1,0 +1,20 @@
+cell fsm_ctrl
+pin clk in
+pin rst in
+pin start in
+pin op<2:0> in
+pin sub out
+pin arith out
+pin grp<1:0> out
+pin fn<1:0> out
+pin ld_res out
+pin done out
+pin s<2:0> out
+pin VDD io
+pin GND io
+inst FF0 braedonh1 dff_r d=NS<0> clk=clk rst=rst q=s<0> VDD=VDD GND=GND
+inst FF1 braedonh1 dff_r d=NS<1> clk=clk rst=rst q=s<1> VDD=VDD GND=GND
+inst FF2 braedonh1 dff_r d=NS<2> clk=clk rst=rst q=s<2> VDD=VDD GND=GND
+inst NXT braedonh1 fsm_next S_IDLE=S_IDLE S_DONE=S_DONE start=start op<2:0>=op<2:0> NS<2:0>=NS<2:0> VDD=VDD GND=GND
+inst DEC braedonh1 fsm_dec s<2:0>=s<2:0> S_IDLE=S_IDLE S_ADD=S_ADD S_SUB=S_SUB S_AND=S_AND S_OR=S_OR S_XOR=S_XOR S_SHL=S_SHL S_DONE=S_DONE VDD=VDD GND=GND
+inst OUT braedonh1 fsm_out S_IDLE=S_IDLE S_ADD=S_ADD S_SUB=S_SUB S_AND=S_AND S_OR=S_OR S_XOR=S_XOR S_SHL=S_SHL S_DONE=S_DONE sub=sub arith=arith ld_res=ld_res done=done grp<1:0>=grp<1:0> fn<1:0>=fn<1:0> VDD=VDD GND=GND

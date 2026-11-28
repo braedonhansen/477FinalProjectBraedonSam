@@ -1,0 +1,2 @@
+cell logic8_tb
+inst DUT braedonh1 logic8 A<7:0>=A7,A6,A5,A4,A3,A2,A1,A0 B<7:0>=B7,B6,B5,B4,B3,B2,B1,B0 fn<1:0>=fn1,fn0 y<7:0>=y7,y6,y5,y4,y3,y2,y1,y0 VDD=VDD GND=GND

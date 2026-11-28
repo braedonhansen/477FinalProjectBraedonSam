@@ -1,0 +1,2 @@
+cell fsm_dec_tb
+inst DUT braedonh1 fsm_dec s<2:0>=s2,s1,s0 S_IDLE=S_IDLE S_ADD=S_ADD S_SUB=S_SUB S_AND=S_AND S_OR=S_OR S_XOR=S_XOR S_SHL=S_SHL S_DONE=S_DONE VDD=VDD GND=GND

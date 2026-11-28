@@ -1,0 +1,5 @@
+*.cdslck
+*.cdslck.*
+*~
+.panic*
+*.log.*

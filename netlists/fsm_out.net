@@ -1,0 +1,25 @@
+cell fsm_out
+pin S_IDLE in
+pin S_ADD in
+pin S_SUB in
+pin S_AND in
+pin S_OR in
+pin S_XOR in
+pin S_SHL in
+pin S_DONE in
+pin sub out
+pin arith out
+pin grp<1:0> out
+pin fn<1:0> out
+pin ld_res out
+pin done out
+pin VDD io
+pin GND io
+inst UAR braedonh1 OR2_1X in_a=S_ADD in_b=S_SUB out_c=arith VDD=VDD GND=GND
+inst UG0 braedonh1 OR3_1X in_a=S_AND in_b=S_OR in_c=S_XOR out_d=grp<0> VDD=VDD GND=GND
+inst ULD braedonh1 NOR2_1X in_a=S_IDLE in_b=S_DONE out_c=ld_res VDD=VDD GND=GND
+inst T0 basic cds_thru src=S_SUB dst=sub
+inst T1 basic cds_thru src=S_SHL dst=grp<1>
+inst T2 basic cds_thru src=S_XOR dst=fn<1>
+inst T3 basic cds_thru src=S_OR dst=fn<0>
+inst T4 basic cds_thru src=S_DONE dst=done

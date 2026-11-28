@@ -1,0 +1,20 @@
+cell alu8
+pin clk in
+pin rst in
+pin start in
+pin op<2:0> in
+pin A<7:0> in
+pin B<7:0> in
+pin result<7:0> out
+pin Z out
+pin N out
+pin C out
+pin V out
+pin done out
+pin VDD io
+pin GND io
+inst RCA braedonh1 rca8 A<7:0>=A<7:0> B<7:0>=B<7:0> S<7:0>=add<7:0> sub=sub c7=c7 c8=c8 VDD=VDD GND=GND
+inst LOG braedonh1 logic8 A<7:0>=A<7:0> B<7:0>=B<7:0> fn<1:0>=fn<1:0> y<7:0>=lg<7:0> VDD=VDD GND=GND
+inst SHF braedonh1 shift8 A<7:0>=A<7:0> sh<2:0>=B<2:0> y<7:0>=sf<7:0> VDD=VDD GND=GND
+inst RES braedonh1 result_stage add_i<7:0>=add<7:0> logic_i<7:0>=lg<7:0> shift_i<7:0>=sf<7:0> grp<1:0>=grp<1:0> result<7:0>=result<7:0> ld_res=ld_res c7=c7 c8=c8 arith=arith clk=clk rst=rst Z=Z N=N C=C V=V VDD=VDD GND=GND
+inst FSM braedonh1 fsm_ctrl op<2:0>=op<2:0> grp<1:0>=grp<1:0> fn<1:0>=fn<1:0> s<2:0>=st<2:0> clk=clk rst=rst start=start sub=sub arith=arith ld_res=ld_res done=done VDD=VDD GND=GND

@@ -1,0 +1,9 @@
+
+inst LD_sub braedonh1 INV_1X in_a=sub out_b=sub_ld VDD=VDD GND=GND
+inst LD_arith braedonh1 INV_1X in_a=arith out_b=arith_ld VDD=VDD GND=GND
+inst LD_grp1 braedonh1 INV_1X in_a=grp1 out_b=grp1_ld VDD=VDD GND=GND
+inst LD_grp0 braedonh1 INV_1X in_a=grp0 out_b=grp0_ld VDD=VDD GND=GND
+inst LD_fn1 braedonh1 INV_1X in_a=fn1 out_b=fn1_ld VDD=VDD GND=GND
+inst LD_fn0 braedonh1 INV_1X in_a=fn0 out_b=fn0_ld VDD=VDD GND=GND
+inst LD_ld_res braedonh1 INV_1X in_a=ld_res out_b=ld_res_ld VDD=VDD GND=GND
+inst LD_done braedonh1 INV_1X in_a=done out_b=done_ld VDD=VDD GND=GND

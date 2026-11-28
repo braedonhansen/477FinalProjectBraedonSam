@@ -1,0 +1,25 @@
+cell rca8
+pin A<7:0> in
+pin B<7:0> in
+pin sub in
+pin S<7:0> out
+pin c7 out
+pin c8 out
+pin VDD io
+pin GND io
+inst X0 braedonh1 XOR2_1X in_a=B<0> in_b=sub out_c=bx<0> VDD=VDD GND=GND
+inst FA0 braedonh1 full_adder_1 A=A<0> B=bx<0> C_in=sub S=S<0> C_out=c<1> VDD=VDD GND=GND
+inst X1 braedonh1 XOR2_1X in_a=B<1> in_b=sub out_c=bx<1> VDD=VDD GND=GND
+inst FA1 braedonh1 full_adder_1 A=A<1> B=bx<1> C_in=c<1> S=S<1> C_out=c<2> VDD=VDD GND=GND
+inst X2 braedonh1 XOR2_1X in_a=B<2> in_b=sub out_c=bx<2> VDD=VDD GND=GND
+inst FA2 braedonh1 full_adder_1 A=A<2> B=bx<2> C_in=c<2> S=S<2> C_out=c<3> VDD=VDD GND=GND
+inst X3 braedonh1 XOR2_1X in_a=B<3> in_b=sub out_c=bx<3> VDD=VDD GND=GND
+inst FA3 braedonh1 full_adder_1 A=A<3> B=bx<3> C_in=c<3> S=S<3> C_out=c<4> VDD=VDD GND=GND
+inst X4 braedonh1 XOR2_1X in_a=B<4> in_b=sub out_c=bx<4> VDD=VDD GND=GND
+inst FA4 braedonh1 full_adder_1 A=A<4> B=bx<4> C_in=c<4> S=S<4> C_out=c<5> VDD=VDD GND=GND
+inst X5 braedonh1 XOR2_1X in_a=B<5> in_b=sub out_c=bx<5> VDD=VDD GND=GND
+inst FA5 braedonh1 full_adder_1 A=A<5> B=bx<5> C_in=c<5> S=S<5> C_out=c<6> VDD=VDD GND=GND
+inst X6 braedonh1 XOR2_1X in_a=B<6> in_b=sub out_c=bx<6> VDD=VDD GND=GND
+inst FA6 braedonh1 full_adder_1 A=A<6> B=bx<6> C_in=c<6> S=S<6> C_out=c7 VDD=VDD GND=GND
+inst X7 braedonh1 XOR2_1X in_a=B<7> in_b=sub out_c=bx<7> VDD=VDD GND=GND
+inst FA7 braedonh1 full_adder_1 A=A<7> B=bx<7> C_in=c7 S=S<7> C_out=c8 VDD=VDD GND=GND

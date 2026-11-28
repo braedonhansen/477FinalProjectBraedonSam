@@ -1,0 +1,16 @@
+cell flag_logic
+pin res<7:0> in
+pin c7 in
+pin c8 in
+pin arith in
+pin Zd out
+pin Cd out
+pin Vd out
+pin VDD io
+pin GND io
+inst NZ0 braedonh1 NOR4_1X in_a=res<0> in_b=res<1> in_c=res<2> in_d=res<3> out_e=z0 VDD=VDD GND=GND
+inst NZ1 braedonh1 NOR4_1X in_a=res<4> in_b=res<5> in_c=res<6> in_d=res<7> out_e=z1 VDD=VDD GND=GND
+inst AZ braedonh1 AND2_1X in_a=z0 in_b=z1 out_c=Zd VDD=VDD GND=GND
+inst AC braedonh1 AND2_1X in_a=c8 in_b=arith out_c=Cd VDD=VDD GND=GND
+inst XV braedonh1 XOR2_1X in_a=c7 in_b=c8 out_c=vx VDD=VDD GND=GND
+inst AV braedonh1 AND2_1X in_a=vx in_b=arith out_c=Vd VDD=VDD GND=GND

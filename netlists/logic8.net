@@ -1,0 +1,15 @@
+cell logic8
+pin A<7:0> in
+pin B<7:0> in
+pin fn<1:0> in
+pin y<7:0> out
+pin VDD io
+pin GND io
+inst SL0 braedonh1 logic_slice a=A<0> b=B<0> fn0=fn<0> fn1=fn<1> y=y<0> VDD=VDD GND=GND
+inst SL1 braedonh1 logic_slice a=A<1> b=B<1> fn0=fn<0> fn1=fn<1> y=y<1> VDD=VDD GND=GND
+inst SL2 braedonh1 logic_slice a=A<2> b=B<2> fn0=fn<0> fn1=fn<1> y=y<2> VDD=VDD GND=GND
+inst SL3 braedonh1 logic_slice a=A<3> b=B<3> fn0=fn<0> fn1=fn<1> y=y<3> VDD=VDD GND=GND
+inst SL4 braedonh1 logic_slice a=A<4> b=B<4> fn0=fn<0> fn1=fn<1> y=y<4> VDD=VDD GND=GND
+inst SL5 braedonh1 logic_slice a=A<5> b=B<5> fn0=fn<0> fn1=fn<1> y=y<5> VDD=VDD GND=GND
+inst SL6 braedonh1 logic_slice a=A<6> b=B<6> fn0=fn<0> fn1=fn<1> y=y<6> VDD=VDD GND=GND
+inst SL7 braedonh1 logic_slice a=A<7> b=B<7> fn0=fn<0> fn1=fn<1> y=y<7> VDD=VDD GND=GND

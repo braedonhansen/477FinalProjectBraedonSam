@@ -1,0 +1,2 @@
+cell dff_r_tb
+inst DUT braedonh1 dff_r d=d clk=clk rst=rst q=q VDD=VDD GND=GND

@@ -1,0 +1,2 @@
+cell result_stage_tb
+inst DUT braedonh1 result_stage add_i<7:0>=add_i_7,add_i_6,add_i_5,add_i_4,add_i_3,add_i_2,add_i_1,add_i_0 logic_i<7:0>=logic_i_7,logic_i_6,logic_i_5,logic_i_4,logic_i_3,logic_i_2,logic_i_1,logic_i_0 shift_i<7:0>=shift_i_7,shift_i_6,shift_i_5,shift_i_4,shift_i_3,shift_i_2,shift_i_1,shift_i_0 grp<1:0>=grp1,grp0 result<7:0>=result7,result6,result5,result4,result3,result2,result1,result0 ld_res=ld_res c7=c7 c8=c8 arith=arith clk=clk rst=rst Z=Z N=N C=C V=V VDD=VDD GND=GND

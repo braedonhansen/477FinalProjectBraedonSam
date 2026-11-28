@@ -1,0 +1,13 @@
+cell logic_slice
+pin a in
+pin b in
+pin fn0 in
+pin fn1 in
+pin y out
+pin VDD io
+pin GND io
+inst UAND braedonh1 AND2_1X in_a=a in_b=b out_c=and_o VDD=VDD GND=GND
+inst UOR braedonh1 OR2_1X in_a=a in_b=b out_c=or_o VDD=VDD GND=GND
+inst UXOR braedonh1 XOR2_1X in_a=a in_b=b out_c=xor_o VDD=VDD GND=GND
+inst M0 braedonh1 MUX_1X S=fn0 A=and_o B=or_o Y=m1 VDD=VDD VSS=GND
+inst M1 braedonh1 MUX_1X S=fn1 A=m1 B=xor_o Y=y VDD=VDD VSS=GND

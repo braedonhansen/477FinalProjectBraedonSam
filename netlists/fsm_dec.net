@@ -1,0 +1,23 @@
+cell fsm_dec
+pin s<2:0> in
+pin S_IDLE out
+pin S_ADD out
+pin S_SUB out
+pin S_AND out
+pin S_OR out
+pin S_XOR out
+pin S_SHL out
+pin S_DONE out
+pin VDD io
+pin GND io
+inst INV0 braedonh1 INV_1X in_a=s<0> out_b=sb<0> VDD=VDD GND=GND
+inst INV1 braedonh1 INV_1X in_a=s<1> out_b=sb<1> VDD=VDD GND=GND
+inst INV2 braedonh1 INV_1X in_a=s<2> out_b=sb<2> VDD=VDD GND=GND
+inst A_S_IDLE braedonh1 AND3_1X in_a=sb<2> in_b=sb<1> in_c=sb<0> out_d=S_IDLE VDD=VDD GND=GND
+inst A_S_ADD braedonh1 AND3_1X in_a=sb<2> in_b=sb<1> in_c=s<0> out_d=S_ADD VDD=VDD GND=GND
+inst A_S_SUB braedonh1 AND3_1X in_a=sb<2> in_b=s<1> in_c=sb<0> out_d=S_SUB VDD=VDD GND=GND
+inst A_S_AND braedonh1 AND3_1X in_a=sb<2> in_b=s<1> in_c=s<0> out_d=S_AND VDD=VDD GND=GND
+inst A_S_OR braedonh1 AND3_1X in_a=s<2> in_b=sb<1> in_c=sb<0> out_d=S_OR VDD=VDD GND=GND
+inst A_S_XOR braedonh1 AND3_1X in_a=s<2> in_b=sb<1> in_c=s<0> out_d=S_XOR VDD=VDD GND=GND
+inst A_S_SHL braedonh1 AND3_1X in_a=s<2> in_b=s<1> in_c=sb<0> out_d=S_SHL VDD=VDD GND=GND
+inst A_S_DONE braedonh1 AND3_1X in_a=s<2> in_b=s<1> in_c=s<0> out_d=S_DONE VDD=VDD GND=GND

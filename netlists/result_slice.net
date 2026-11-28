@@ -1,0 +1,17 @@
+cell result_slice
+pin add_i in
+pin logic_i in
+pin shift_i in
+pin grp0 in
+pin grp1 in
+pin ld_res in
+pin clk in
+pin rst in
+pin r out
+pin mx out
+pin VDD io
+pin GND io
+inst M0 braedonh1 MUX_1X S=grp0 A=add_i B=logic_i Y=u VDD=VDD VSS=GND
+inst M1 braedonh1 MUX_1X S=grp1 A=u B=shift_i Y=mx VDD=VDD VSS=GND
+inst MH braedonh1 MUX_1X S=ld_res A=r B=mx Y=dq VDD=VDD VSS=GND
+inst FF braedonh1 dff_r d=dq clk=clk rst=rst q=r VDD=VDD GND=GND
